@@ -1,0 +1,1 @@
+0.1 stworzenie szaty graficznej oraz przycisków funkcyjnych.
