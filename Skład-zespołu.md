@@ -1,5 +1,5 @@
-Arkadiusz Czapliński
+Arkadiusz Czapliński obsługa akcji przycisków dostęp do podzespołów.
 
-Krystian Leszkowicz
+Krystian Leszkowicz Dodatkowe funkcje oraz interfejs użytkownika 
 
-Marcin Piotrowski 
+Marcin Piotrowski Grafika oraz wygląd aplikacji
