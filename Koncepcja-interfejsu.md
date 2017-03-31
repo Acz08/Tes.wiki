@@ -1,3 +1,5 @@
-[Przykład interfejsu ](https://drive.google.com/open?id=0BxzXUprzI_FWb0lnM25KLTRTU1U)
+Przykładowy wygląd interfejsu:
 
-![](https://drive.google.com/open?id=0BxzXUprzI_FWWFJYcFZhazhQczQ)
+[1](https://drive.google.com/open?id=0BxzXUprzI_FWWFJYcFZhazhQczQ)
+
+[2](https://drive.google.com/open?id=0BxzXUprzI_FWZG1odUlmTTBsb28)
