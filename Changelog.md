@@ -1,6 +1,7 @@
 **Version 0.1.2**
 
 -Camera
+
 -LED
 
 
@@ -9,7 +10,9 @@
 
 26.04.2017
 Wprowadzono kody ukrytych menu 
+
 Kopiowanie kodów do schowka
+
 Działanie niektórych przycisków
 
 **Version 0.1**
