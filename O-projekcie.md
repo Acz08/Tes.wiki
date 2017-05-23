@@ -3,4 +3,5 @@ Tester_App
 
 
 Opis:
-Aplikacja do testowania urządzeń z Androidem. Przekierowanie do menu serwisowego danego telefonu.
+Aplikacja służąca do testowania urządzeń z Androidem.
+Dodatkowo umożliwia przekierowanie do menu serwisowego danego telefonu.
