@@ -1,3 +1,10 @@
+**Version 0.9**
+Sensor
+
+Touch
+
+Poprawa graficzna
+
 **Version 0.1.2**
 
 -Camera
