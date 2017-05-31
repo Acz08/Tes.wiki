@@ -1,8 +1,8 @@
 **Version 0.9**
 
-Sensor
+-Sensor
 
-Touch
+-Touch
 
 Poprawa graficzna
 
@@ -11,8 +11,6 @@ Poprawa graficzna
 -Camera
 
 -LED
-
-
 
 **Version 0.1.1**
 
@@ -24,7 +22,5 @@ Kopiowanie kodów do schowka
 Działanie niektórych przycisków
 
 **Version 0.1**
-
-29.03.2017
 
 Stworzenie szaty graficznej oraz przycisków funkcyjnych.
