@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/0B72I2khKXFjZZlBhdEpqQnpsOEk/view?usp=sharing)![]
+[Logo](https://drive.google.com/open?id=0B72I2khKXFjZZlBhdEpqQnpsOEk)![]
 
 Application for testing devices components.
 
