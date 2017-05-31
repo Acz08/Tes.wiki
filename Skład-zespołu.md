@@ -1,5 +1,5 @@
-Arkadiusz Czapliński obsługa akcji przycisków dostęp do podzespołów.
+Arkadiusz Czapliński: obsługa akcji przycisków dostęp do podzespołów, funkcje testowania
 
-Krystian Leszkowicz Dodatkowe funkcje oraz interfejs użytkownika 
+Marcin Piotrowski: interfejs użytkownika, funkcje testowania
 
-Marcin Piotrowski Grafika oraz wygląd aplikacji
+Krystian Leszkowicz: wygląd aplikacji, szata graficzna, funkcje testowania
