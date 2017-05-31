@@ -3,7 +3,7 @@ Narzędzia:
 Android Studio
 
 Zastosowane przykładowe technologie i biblioteki:
-- Schowek Android Dialer Wykorzystanie podzespołów urządzeń
+- Schowek Android Dialer wykorzystanie podzespołów urządzeń
 - Wibracja wykorzystuje m.in. android.os.Vibrator;
 - Generator tonów wykorzystuje m.in android.media.AudioManager, ToneGenerator;
 - Sensor wykorzystuje m.in android.hardware.Sensor,SensorManager;
